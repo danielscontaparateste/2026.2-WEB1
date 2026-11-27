@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>DOM - Document Object Model</title>
+</head>
+<body>
+
+    <div id="container">
+        <div id="game_input">
+            <form id="formX">
+                <label for="iptX">X: </label>
+                <input type="number" id="iptX">
+                <button type="button" onclick="create_game()" id="btnMostrar">Mostrar</button>  
+                <button type="button" onclick="exit_game()">Limpar</button>
+            </form>
+        </div>
+        <div id="game_boxes"></div>
+        <div id="game_output"></div>
+    </div>
+
+    <script type="text/javascript" src="js/script.js"></script>
+</body>
+</html>
+
+
